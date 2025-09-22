@@ -1,0 +1,91 @@
+h1 {
+    color: brown;
+}
+
+
+/* 
+
+selector {
+    property: value;
+}
+
+
+
+*/
+
+body {
+    background-color: pink;
+    width: 600px;
+    /* height: 100px; */
+}
+
+hr {
+    border: 10px solid;
+}
+
+span {
+    border: 2px solid black;
+    font-size: 50px;
+}
+
+p {
+    color: blue;
+    font-size: 20px;
+    border: 1px solid black;
+    margin: 10px;   
+    padding: 5px;
+    text-align: center;
+    text-decoration: wavy underline green;
+}
+
+#starting {
+    color: red;
+    font-size: 50px;
+}
+
+#starting:hover {
+    color: rgb(125, 26, 26);
+    cursor: pointer;
+}
+
+.nav {
+    text-align: right;
+    /* background-color: gre; */
+    color: aqua;
+}
+
+
+
+
+.box {
+    width: 150px;
+    height: 150px;
+    border: 3px solid black;
+    margin: 40px;
+}
+
+.box:hover {
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+
+.straightline {
+    width: 400px;
+    border: 2px solid red;
+    margin: 20px;
+}
+
+/* 
+
+
+color
+background-color
+font-size
+
+border
+
+padding
+
+*/
+
